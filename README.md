@@ -12,9 +12,9 @@ Smart-contract and full-stack developer based in Alexandria, Egypt 🇪🇬. I b
 - **End to end:** contracts, frontend, infra, deploy
 
 ### 🚀 Shipped
-| Project | What it is | Chain | Link |
-|---|---|---|---|
-| **EnoxSwap** | DEX aggregator | BSC | [enoxswap.com](https://enoxswap.com) |
+| Project | What it is | Chain |
+|---|---|---|
+| **EnoxSwap** | DEX aggregator | BSC |
 
 
 ### 🛠 Stack
